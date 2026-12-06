@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.1.8]
+### Changes
+* Fixed issue with space suit recipe.
+
 ## [2.1.7]
 ### Changes
 * Fixed various occultism recipes.
