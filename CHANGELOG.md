@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.1.9]
+### Changes
+* Curseforge has removed NCR since the last time I pushed, see 2.1.8 for the changes.
+
 ## [2.1.8]
 ### Changes
 * Fixed issue with space suit recipe.
