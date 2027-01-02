@@ -7,8 +7,8 @@
     "item.kubejs.tiny_fluix_crystal": "Winziger Fluix Quartz Kristall",
     "item.kubejs.growing_tiny_certus_crystal": "Winziger Certus Quartz Kristall",
     "item.kubejs.growing_tiny_fluix_crystal": "Winziger Fluix Quartz Kristall",
-    "item.kubejs.small_certus_crystal": "",
-    "item.kubejs.small_fluix_crystal": "",
+    "item.kubejs.small_certus_crystal": "Kleiner Certus Quartz Kristall",
+    "item.kubejs.small_fluix_crystal": "Kleiner Fluix Quartz Kristall",
     "item.kubejs.growing_small_certus_crystal": "",
     "item.kubejs.growing_small_fluix_crystal": "",
     "item.kubejs.incomplete_calculation_processor": "",
@@ -261,5 +261,6 @@
     "cabin.profession.fishing": "",
     "cabin.profession.smithing": "",
     "cabin.import.prefix": "",
-    "alias.emi.drawer_key": ""
+    "alias.emi.drawer_key": "",
+    "item.create.brass_hand": "Gold Hand"
 }
